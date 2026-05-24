@@ -155,6 +155,9 @@ export default function Contact() {
         <p className="text-xs font-[family-name:var(--font-lato)] text-[#7a5c3c] text-center">
           © {new Date().getFullYear()} Slow Bar Coffee. All rights reserved.
         </p>
+        <p className="text-xs font-[family-name:var(--font-lato)] text-[#a08060]">
+          Designed &amp; built by Namon Kongkaew
+        </p>
       </div>
     </section>
   );
